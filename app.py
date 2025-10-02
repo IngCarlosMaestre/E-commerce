@@ -26,6 +26,7 @@ db = SQLAlchemy(app)
 class User(db.Model):
     id = db.Column(db.Integer, primary_key=True)
     name = db.Column(db.String(100), nullable=False)
+    
 @app.route('/test-db')
 def test_db():
     try:
